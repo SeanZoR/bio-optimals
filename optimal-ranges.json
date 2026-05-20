@@ -1,0 +1,2851 @@
+{
+  "_meta": {
+    "source": "https://www.longevity-tools.com",
+    "scraped": "2026-05-20",
+    "note": "Optimal/borderline/abnormal ranges, calculations, interpreters scraped from longevity-tools.com. Some pages are work-in-progress on the source site — fields may be null where data was not published.",
+    "counts": {
+      "biomarkers": 57,
+      "calculations": 27,
+      "interpreters": 7
+    }
+  },
+  "biomarkers": {
+    "S-glucose": {
+      "name": "Glucose (Serum, fasting)",
+      "units": [
+        "mg/dL",
+        "mmol/L"
+      ],
+      "optimal": {
+        "min": 75,
+        "max": 88,
+        "unit": "mg/dL"
+      },
+      "optimal_alternatives": {
+        "optimaldx": {
+          "min": 75,
+          "max": 86,
+          "unit": "mg/dL"
+        },
+        "low_mortality": {
+          "min": 80,
+          "max": 94,
+          "unit": "mg/dL"
+        }
+      },
+      "borderline": {
+        "min": 100,
+        "max": 125,
+        "unit": "mg/dL"
+      },
+      "abnormal_high": 126,
+      "abnormal_low": null,
+      "lab_reference": {
+        "min": 72,
+        "max": 100,
+        "unit": "mg/dL"
+      },
+      "direction": "in_range",
+      "note": "Fasting blood sugar concentration reflecting carbohydrate metabolism and glycemic control.",
+      "sex_specific": null
+    },
+    "S-insulin": {
+      "name": "Insulin (Serum, fasting)",
+      "units": [
+        "µIU/mL",
+        "mIU/L",
+        "pmol/L",
+        "µg/L"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 6,
+        "unit": "µIU/mL"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Primary energy storage hormone; fasting level is an early indicator of insulin resistance.",
+      "sex_specific": null,
+      "source_note": "Per Peter Attia. Page marked work-in-progress; no borderline/abnormal cutoffs published."
+    },
+    "S-C-peptide": {
+      "name": "C-Peptide (Serum)",
+      "units": [
+        "ng/mL",
+        "µg/L",
+        "nmol/L",
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 1.1,
+        "max": 2.1,
+        "unit": "ng/mL"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "in_range",
+      "note": "Reflects pancreatic insulin secretion and beta-cell function; used to assess glucose metabolism.",
+      "sex_specific": null,
+      "source_note": "Per OptimalDX."
+    },
+    "B-HbA1c": {
+      "name": "Hemoglobin A1c (Whole blood)",
+      "units": [
+        "%",
+        "mmol/mol",
+        "mmol/L",
+        "mg/dL"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 5.7,
+        "unit": "%"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Reflects average blood glucose over the prior 2–3 months; primary marker of long-term glycemic control.",
+      "sex_specific": null,
+      "source_note": "Per Peter Attia."
+    },
+    "S-ApoA1": {
+      "name": "Apolipoprotein A-1 (Serum)",
+      "units": [
+        "g/L",
+        "mg/dL",
+        "µmol/L"
+      ],
+      "optimal": {
+        "min": 1.5,
+        "max": 2.1,
+        "unit": "g/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "higher_better",
+      "note": "Primary protein component of HDL; considered a superior marker to HDL-C for anti-atherogenic activity.",
+      "sex_specific": null,
+      "source_note": "Per OptimalDX."
+    },
+    "S-ApoB": {
+      "name": "Apolipoprotein B (Serum)",
+      "units": [
+        "mg/dL",
+        "g/L",
+        "µmol/L"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 30,
+        "unit": "mg/dL"
+      },
+      "optimal_alternatives": {
+        "optimaldx": {
+          "min": 52,
+          "max": 80,
+          "unit": "mg/dL"
+        },
+        "attia": {
+          "min": null,
+          "max": 65,
+          "unit": "mg/dL"
+        },
+        "acc_aha_2026": {
+          "min": null,
+          "max": 90,
+          "unit": "mg/dL"
+        }
+      },
+      "borderline": {
+        "min": 70,
+        "max": 100,
+        "unit": "mg/dL"
+      },
+      "abnormal_high": 100,
+      "abnormal_low": null,
+      "lab_reference": {
+        "min": 60,
+        "max": 130,
+        "unit": "mg/dL"
+      },
+      "direction": "lower_better",
+      "note": "Encompasses all atherogenic lipoprotein particles (LDL, IDL, VLDL, Lp(a)); the best single marker for ASCVD risk.",
+      "sex_specific": null,
+      "tiers": {
+        "optimal": "<30",
+        "low_risk": "30–70",
+        "moderate_risk": "70–100",
+        "high_risk": ">100"
+      }
+    },
+    "S-HDL": {
+      "name": "HDL Cholesterol (Serum)",
+      "units": [
+        "mg/dL",
+        "mmol/L"
+      ],
+      "optimal": {
+        "min": 50,
+        "max": null,
+        "unit": "mg/dL"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": 40,
+      "direction": "higher_better",
+      "note": "High-density lipoprotein cholesterol; helps remove cholesterol from arteries and bloodstream.",
+      "sex_specific": null,
+      "source_note": "Per Peter Attia. Standard clinical cutoff for low HDL is <40 mg/dL."
+    },
+    "S-LDL": {
+      "name": "LDL Cholesterol (Serum)",
+      "units": [
+        "mg/dL",
+        "mmol/L"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 70,
+        "unit": "mg/dL"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Low-density lipoprotein cholesterol; carries cholesterol particles that can accumulate in artery walls.",
+      "sex_specific": null,
+      "source_note": "Per Peter Attia."
+    },
+    "S-Lp-a": {
+      "name": "Lipoprotein(a) (Serum)",
+      "units": [
+        "mg/dL",
+        "g/L",
+        "nmol/L"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 30,
+        "unit": "mg/dL"
+      },
+      "optimal_alternatives": {
+        "eas": {
+          "min": null,
+          "max": 50,
+          "unit": "mg/dL"
+        }
+      },
+      "borderline": null,
+      "abnormal_high": 50,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Independent, largely genetic risk factor for cardiovascular disease; remains relatively stable throughout life.",
+      "sex_specific": null,
+      "source_note": "Per Peter Attia (<30) and European Atherosclerosis Society (<50). mg/dL to nmol/L conversion varies by individual (up to ~30%)."
+    },
+    "S-TAG": {
+      "name": "Triglycerides (Serum)",
+      "units": [
+        "mg/dL",
+        "mmol/L"
+      ],
+      "optimal": {
+        "min": 70,
+        "max": 80,
+        "unit": "mg/dL"
+      },
+      "optimal_alternatives": {
+        "attia": {
+          "min": null,
+          "max": 100,
+          "unit": "mg/dL"
+        }
+      },
+      "borderline": {
+        "min": 100,
+        "max": 150,
+        "unit": "mg/dL"
+      },
+      "abnormal_high": 150,
+      "abnormal_low": null,
+      "lab_reference": {
+        "min": 40,
+        "max": 150,
+        "unit": "mg/dL"
+      },
+      "direction": "lower_better",
+      "note": "Main form of fat in blood, produced from excess dietary energy; elevated levels signal insulin resistance.",
+      "sex_specific": null
+    },
+    "S-VLDL": {
+      "name": "VLDL Cholesterol (Serum)",
+      "units": [
+        "mg/dL",
+        "mmol/L"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 15,
+        "unit": "mg/dL"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Very-low-density lipoprotein; carries triglycerides through the bloodstream and contributes to cardiovascular risk.",
+      "sex_specific": null,
+      "source_note": "Per Peter Attia."
+    },
+    "S-hsCRP": {
+      "name": "High-Sensitivity C-Reactive Protein (Serum)",
+      "units": [
+        "mg/L",
+        "µg/mL"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 1,
+        "unit": "mg/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Marker of systemic inflammation; elevated levels correlate with increased cardiovascular and all-cause mortality.",
+      "sex_specific": null,
+      "source_note": "Per Peter Attia. CRP increases 3–5x with aging (Ferrucci et al., 2005)."
+    },
+    "S-creatinine": {
+      "name": "Creatinine (Serum)",
+      "units": [
+        "umol/L"
+      ],
+      "optimal": {
+        "min": 65,
+        "max": 97,
+        "unit": "umol/L"
+      },
+      "borderline": {
+        "min": 59,
+        "max": 104,
+        "unit": "umol/L",
+        "label": "normal lab range"
+      },
+      "abnormal_high": 97,
+      "abnormal_low": 65,
+      "direction": "in_range",
+      "note": "Waste product of muscle creatine metabolism filtered by the kidneys; influenced by muscle mass, dietary meat, supplementation, and exercise. Low values reflect compromised muscle mass or protein status; elevated values typically indicate impaired kidney clearance or increased muscle catabolism.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 65,
+            "max": 97,
+            "unit": "umol/L"
+          },
+          "normal_lab": {
+            "min": 59,
+            "max": 104,
+            "unit": "umol/L"
+          }
+        },
+        "female": {
+          "note": "Female ranges referenced on page but specific values not displayed in scraped content"
+        }
+      }
+    },
+    "S-cystatin-C": {
+      "name": "Cystatin C (Serum)",
+      "units": [
+        "mg/L"
+      ],
+      "optimal": {
+        "min": 0.55,
+        "max": 0.8,
+        "unit": "mg/L"
+      },
+      "borderline": {
+        "min": 0.7,
+        "max": 1.08,
+        "unit": "mg/L",
+        "label": "elevated; associated with 20% mortality at 15 years"
+      },
+      "abnormal_high": 1.08,
+      "abnormal_low": null,
+      "direction": "lower_is_better",
+      "note": "Better marker of kidney function than creatinine since it is not affected by muscle mass; top predictor of biological age. Standard lab range 0.61-0.95 mg/L. Peter Attia recommends <1 mg/L; OptimalDX 0.62-0.9 mg/L. Values >1.08 mg/L correlate with 50% mortality at 15 years. Can be unreliable with untreated thyroid disease or chronic steroid use.",
+      "sex_specific": null
+    },
+    "S-uric-acid": {
+      "name": "Uric Acid (Serum)",
+      "units": [
+        "mg/dL",
+        "umol/L"
+      ],
+      "optimal": {
+        "min": null,
+        "max": 5,
+        "unit": "mg/dL",
+        "max_si": 297,
+        "unit_si": "umol/L"
+      },
+      "borderline": null,
+      "abnormal_high": 5,
+      "abnormal_low": null,
+      "direction": "lower_is_better",
+      "note": "Uric acid levels should be maintained at the lower end of the normal range to support longevity and reduce disease risk; Peter Attia recommends <5 mg/dL, David Perlmutter <5.5 mg/dL.",
+      "sex_specific": {
+        "male": {
+          "optimal_max": 5,
+          "unit": "mg/dL",
+          "optimal_max_si": 297,
+          "unit_si": "umol/L"
+        },
+        "female": {
+          "optimal": {
+            "min": 2,
+            "max": 4,
+            "unit": "mg/dL"
+          },
+          "optimal_si": {
+            "min": 119,
+            "max": 238,
+            "unit": "umol/L"
+          },
+          "source": "Kuwabara et al. 2020"
+        }
+      }
+    },
+    "S-albumin": {
+      "name": "Albumin (Serum)",
+      "units": [
+        "g/dL",
+        "g/L"
+      ],
+      "optimal": {
+        "min": 4.5,
+        "max": 5.2,
+        "unit": "g/dL",
+        "min_si": 45,
+        "max_si": 52,
+        "unit_si": "g/L"
+      },
+      "borderline": {
+        "min": 3.4,
+        "max": 5.4,
+        "unit": "g/dL",
+        "label": "normal lab range"
+      },
+      "abnormal_high": 5.4,
+      "abnormal_low": 3.4,
+      "direction": "higher_is_better",
+      "note": "Principal liver-synthesized plasma protein maintaining oncotic pressure; higher levels within optimal range associated with reduced all-cause mortality. Low (<3.4) linked to illness, chronic inflammation, liver/kidney disease, malnutrition. High (>5.4) linked to dehydration and insulin resistance. Albumin decreases with age.",
+      "sex_specific": null
+    },
+    "S-ALP": {
+      "name": "Alkaline Phosphatase (Serum)",
+      "units": [
+        "IU/L",
+        "ukat/L"
+      ],
+      "optimal": {
+        "min": 50,
+        "max": 100,
+        "unit": "IU/L"
+      },
+      "borderline": {
+        "min": 40,
+        "max": 130,
+        "unit": "IU/L",
+        "label": "normal lab range"
+      },
+      "abnormal_high": 130,
+      "abnormal_low": 40,
+      "direction": "in_range",
+      "note": "Primarily released from bile ducts and bone, with minor contributions from intestinal, renal, and placental sources. Low values associate with malnutrition, deficiencies, liver disease, and certain medications; high values indicate cholestatic liver injury, bone disorders, gut issues, kidney disease, or vitamin D deficiency.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 50,
+            "max": 100,
+            "unit": "IU/L"
+          }
+        },
+        "female": {
+          "note": "Female-specific range not detailed in scraped content"
+        }
+      }
+    },
+    "S-ALT": {
+      "name": "Alanine Aminotransferase (Serum)",
+      "units": [
+        "IU/L",
+        "ukat/L"
+      ],
+      "optimal": {
+        "min": 10,
+        "max": 26,
+        "unit": "IU/L",
+        "min_si": 0.17,
+        "max_si": 0.43,
+        "unit_si": "ukat/L"
+      },
+      "borderline": {
+        "min": 12,
+        "max": 48,
+        "unit": "IU/L",
+        "label": "normal lab range"
+      },
+      "abnormal_high": 26,
+      "abnormal_low": 10,
+      "direction": "lower_is_better",
+      "note": "Highly liver-specific transaminase indicating hepatic and minor muscle/pancreatic function. Peter Attia recommends <25 IU/L for males; OptimalDX 10-26 IU/L. High ALT linked to fatty liver, viral hepatitis, cirrhosis, muscle damage, biliary disease, statins/NSAIDs. Low ALT linked to low muscle mass, B6 deficiency, CKD, and increased mortality in elderly.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 10,
+            "max": 26,
+            "unit": "IU/L"
+          }
+        },
+        "female": {
+          "note": "Female-specific range not detailed in scraped content"
+        }
+      }
+    },
+    "S-AST": {
+      "name": "Aspartate Aminotransferase (Serum)",
+      "units": [
+        "IU/L",
+        "ukat/L"
+      ],
+      "optimal": {
+        "min": 10,
+        "max": 25,
+        "unit": "IU/L",
+        "min_si": 0.17,
+        "max_si": 0.42,
+        "unit_si": "ukat/L"
+      },
+      "borderline": {
+        "min": 10,
+        "max": 50,
+        "unit": "IU/L",
+        "label": "normal lab range"
+      },
+      "abnormal_high": 25,
+      "abnormal_low": 10,
+      "direction": "lower_is_better",
+      "note": "Enzyme released primarily from liver and muscle tissue; elevated levels may indicate muscle injury, liver damage, or tissue injury. Low levels usually not concerning but may suggest vitamin B6 deficiency or advanced liver disease. Based on Peter Attia and OptimalDX recommendations.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 10,
+            "max": 25,
+            "unit": "IU/L"
+          }
+        },
+        "female": {
+          "note": "Female-specific range referenced but not detailed in scraped content"
+        }
+      }
+    },
+    "S-GGT": {
+      "name": "Gamma-glutamyl Transferase (Serum)",
+      "units": [
+        "IU/L",
+        "ukat/L"
+      ],
+      "optimal": {
+        "min": 8,
+        "max": 17,
+        "unit": "IU/L"
+      },
+      "borderline": {
+        "min": 11,
+        "max": 62,
+        "unit": "IU/L",
+        "label": "normal lab range; >=16.5 metabolic syndrome risk, >=18 insulin resistance/cancer risk, >=20.5 impaired glucose tolerance"
+      },
+      "abnormal_high": 17,
+      "abnormal_low": null,
+      "direction": "lower_is_better",
+      "note": "Originates primarily from liver hepatocytes and cholangiocytes; elevated levels indicate potential liver dysfunction, pancreatic issues, or metabolic disorders. Optimal levels support longevity and metabolic health.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 8,
+            "max": 17,
+            "unit": "IU/L"
+          }
+        },
+        "female": {
+          "note": "Female-specific range not detailed in scraped content"
+        }
+      }
+    },
+    "S-tBIL": {
+      "name": "Total Bilirubin (Serum)",
+      "units": [
+        "mg/dL",
+        "umol/L"
+      ],
+      "optimal": {
+        "min": 0.6,
+        "max": 1.1,
+        "unit": "mg/dL"
+      },
+      "borderline": {
+        "min": 0.2,
+        "max": 1.1,
+        "unit": "mg/dL",
+        "label": "normal lab range; OptimalDx 0.5-0.9; lowest mortality 0.55-1.05; Peter Attia <1.2"
+      },
+      "abnormal_high": 1.1,
+      "abnormal_low": 0.6,
+      "direction": "in_range",
+      "note": "End-product of heme metabolism reflecting both liver clearance and red blood cell breakdown; U-shaped mortality curve. Low (<0.6) associated with systemic inflammation, oxidative stress, stroke, and metabolic syndrome. High (>1.1) associated with liver dysfunction, hepatitis, hemolysis, and biliary obstruction.",
+      "sex_specific": null
+    },
+    "S-dBIL": {
+      "name": "Direct Bilirubin (Serum)",
+      "units": [
+        "mg/dL",
+        "umol/L"
+      ],
+      "optimal": {
+        "min": 0.1,
+        "max": 0.15,
+        "unit": "mg/dL",
+        "min_si": 1.7,
+        "max_si": 2.6,
+        "unit_si": "umol/L"
+      },
+      "borderline": {
+        "min": 0,
+        "max": 0.3,
+        "unit": "mg/dL",
+        "min_si": 0,
+        "max_si": 5.1,
+        "unit_si": "umol/L",
+        "label": "normal lab range"
+      },
+      "abnormal_high": 0.3,
+      "abnormal_low": null,
+      "direction": "lower_is_better",
+      "note": "Measures the conjugated form of bilirubin produced by the liver; elevated levels may indicate liver dysfunction or bile duct obstruction. Optimal threshold is approximately half the upper limit of conventional lab ranges.",
+      "sex_specific": null
+    },
+    "S-LDH": {
+      "name": "Lactate Dehydrogenase (Serum)",
+      "units": [
+        "IU/L",
+        "ukat/L"
+      ],
+      "optimal": {
+        "min": 140,
+        "max": 200,
+        "unit": "IU/L"
+      },
+      "borderline": {
+        "min": 135,
+        "max": 240,
+        "unit": "IU/L",
+        "label": "normal lab range; borderline low 120-140, borderline high 200-240"
+      },
+      "abnormal_high": 240,
+      "abnormal_low": 120,
+      "direction": "in_range",
+      "note": "Intracellular enzyme released into the blood from damaged or stressed cells. Higher values suggest cell damage in muscle, liver, heart, kidneys, lungs, or red blood cells; lower values may indicate insufficient enzyme levels.",
+      "sex_specific": null
+    },
+    "HCT": {
+      "name": "Hematocrit",
+      "units": [
+        "%",
+        "L/L"
+      ],
+      "optimal": {
+        "min": 40,
+        "max": 48,
+        "unit": "%"
+      },
+      "borderline": {
+        "min": 38.5,
+        "max": 52
+      },
+      "abnormal_high": 52,
+      "abnormal_low": 38.5,
+      "direction": "in_range",
+      "note": "Percentage of blood volume occupied by red blood cells; reflects oxygen-carrying capacity and is influenced by hydration, altitude, and erythropoiesis.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 40,
+            "max": 48,
+            "unit": "%"
+          },
+          "normal_lab": {
+            "min": 38.5,
+            "max": 52
+          }
+        },
+        "female": {
+          "note": "Female-specific ranges referenced but not detailed on source page"
+        }
+      }
+    },
+    "HGB": {
+      "name": "Hemoglobin",
+      "units": [
+        "g/dL",
+        "g/L",
+        "mmol/L"
+      ],
+      "optimal": {
+        "min": 14,
+        "max": 16.5,
+        "unit": "g/dL"
+      },
+      "borderline": {
+        "min": 13,
+        "max": 17.5
+      },
+      "abnormal_high": 17.5,
+      "abnormal_low": 13,
+      "direction": "in_range",
+      "note": "Iron-containing oxygen transport protein in red blood cells that carries oxygen from lungs to tissues.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 14,
+            "max": 16.5,
+            "unit": "g/dL"
+          },
+          "normal_lab": {
+            "min": 13,
+            "max": 17.5
+          }
+        },
+        "female": {
+          "note": "Not detailed on source page"
+        }
+      }
+    },
+    "MCH": {
+      "name": "Mean Corpuscular Hemoglobin",
+      "units": [
+        "pg",
+        "fmol"
+      ],
+      "optimal": {
+        "min": 28,
+        "max": 31.9,
+        "unit": "pg"
+      },
+      "borderline": {
+        "min": 27,
+        "max": 33
+      },
+      "abnormal_high": 33,
+      "abnormal_low": 27,
+      "direction": "in_range",
+      "note": "Average hemoglobin content per red blood cell; deviations suggest iron deficiency, B12/folate insufficiency, or hematologic conditions.",
+      "sex_specific": null
+    },
+    "MCHC": {
+      "name": "Mean Corpuscular Hemoglobin Concentration",
+      "units": [
+        "g/dL",
+        "g/L",
+        "mmol/L"
+      ],
+      "optimal": {
+        "min": 34,
+        "max": 36,
+        "unit": "g/dL"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "in_range",
+      "note": "Average concentration of hemoglobin in red blood cells; used to assess oxygen-carrying capacity and detect anemia or blood disorders.",
+      "sex_specific": null
+    },
+    "MCV": {
+      "name": "Mean Corpuscular Volume",
+      "units": [
+        "fL"
+      ],
+      "optimal": {
+        "min": 82,
+        "max": 92,
+        "unit": "fL"
+      },
+      "borderline": {
+        "min": 80,
+        "max": 100
+      },
+      "abnormal_high": 95.8,
+      "abnormal_low": 82,
+      "direction": "in_range",
+      "note": "Average volume (size) of red blood cells; reflects bone marrow function and iron/B12/folate status.",
+      "sex_specific": {
+        "male": {
+          "abnormal_high": 95.8,
+          "note": "MCV >=95.8 fL associated with HR 1.51 for all-cause and cancer mortality"
+        },
+        "female": {
+          "abnormal_high": 94.2,
+          "note": "MCV >=94.2 fL associated with HR 1.25 for all-cause mortality"
+        }
+      }
+    },
+    "PLT": {
+      "name": "Platelets",
+      "units": [
+        "x10^9/L",
+        "x10^3/uL",
+        "cells/uL"
+      ],
+      "optimal": {
+        "min": 200,
+        "max": 300,
+        "unit": "x10^9/L"
+      },
+      "borderline": {
+        "min": 150,
+        "max": 400
+      },
+      "abnormal_high": 300,
+      "abnormal_low": 180,
+      "direction": "in_range",
+      "note": "U-shaped mortality curve; <180 associated with cancer risk (HR 1.28), 301-450 associated with mortality (HR 1.42) and cardiovascular disease (HR 1.32).",
+      "sex_specific": null
+    },
+    "RBC": {
+      "name": "Red Blood Cell Count",
+      "units": [
+        "x10^12/L",
+        "x10^6/uL"
+      ],
+      "optimal": {
+        "min": 4.8,
+        "max": 5.5,
+        "unit": "x10^12/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "in_range",
+      "note": "Concentration of oxygen-carrying erythrocytes; optimal levels support longevity and health.",
+      "sex_specific": {
+        "male": {
+          "optimal": {
+            "min": 4.8,
+            "max": 5.5,
+            "unit": "x10^12/L"
+          }
+        },
+        "female": {
+          "optimal": {
+            "min": 4.3,
+            "max": 4.8,
+            "unit": "x10^12/L"
+          }
+        }
+      }
+    },
+    "RDW": {
+      "name": "Red Blood Cell Distribution Width",
+      "units": [
+        "%"
+      ],
+      "optimal": {
+        "min": 11.0,
+        "max": 12.6,
+        "unit": "%"
+      },
+      "borderline": {
+        "min": 12.6,
+        "max": 14.5
+      },
+      "abnormal_high": 14.5,
+      "abnormal_low": 11.0,
+      "direction": "lower_better",
+      "note": "Variation in red blood cell size; elevated levels associate with nutrient deficiencies (iron, B12, folate), inflammation, and increased mortality risk; rises naturally with age.",
+      "sex_specific": null
+    },
+    "WBC": {
+      "name": "White Blood Cell Count",
+      "units": [
+        "x10^9/L",
+        "x10^3/uL",
+        "cells/uL"
+      ],
+      "optimal": {
+        "min": 3.5,
+        "max": 6.0,
+        "unit": "x10^9/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "in_range",
+      "note": "Reflects immune system function; optimal levels suggest balanced immunity associated with better health outcomes and longevity.",
+      "sex_specific": null
+    },
+    "LYM": {
+      "name": "Lymphocytes (percent)",
+      "units": [
+        "%"
+      ],
+      "optimal": {
+        "min": 30,
+        "max": 35,
+        "unit": "%"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "higher_better",
+      "note": "Percentage of lymphocytes among total WBCs; critical for immune response; tends to decrease during aging.",
+      "sex_specific": null
+    },
+    "MONOabs": {
+      "name": "Monocytes (absolute)",
+      "units": [
+        "x10^9/L",
+        "x10^3/uL",
+        "cells/uL"
+      ],
+      "optimal": {
+        "min": 0.2,
+        "max": 0.4,
+        "unit": "x10^9/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "in_range",
+      "note": "Absolute monocyte count; monocytes are white blood cells important for immune function and inflammation regulation.",
+      "sex_specific": null
+    },
+    "NEUabs": {
+      "name": "Neutrophils (absolute)",
+      "units": [
+        "x10^9/L",
+        "x10^3/uL",
+        "cells/uL"
+      ],
+      "optimal": {
+        "min": 1.9,
+        "max": 4.2,
+        "unit": "x10^9/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "in_range",
+      "note": "Absolute neutrophil count; key indicator of immune function and overall health status.",
+      "sex_specific": null
+    },
+    "S-ferritin": {
+      "name": "Serum Ferritin",
+      "units": [
+        "ug/L",
+        "ng/mL",
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 60,
+        "max": 110,
+        "unit": "ug/L"
+      },
+      "borderline": {
+        "min": 45,
+        "max": 194
+      },
+      "abnormal_high": 194,
+      "abnormal_low": 50,
+      "direction": "in_range",
+      "note": "Reflects iron stores and inflammation; <60 may cause symptoms, <40 linked to hair loss in women, <75 to RLS, >194 (males) to increased all-cause mortality, >500 symptomatic hemochromatosis.",
+      "sex_specific": {
+        "male": {
+          "abnormal_high": 194,
+          "normal_lab": {
+            "min": 22,
+            "max": 500
+          }
+        },
+        "female": {
+          "note": "Premenopausal women typically have lower reference ranges; <40 linked to hair loss"
+        }
+      }
+    },
+    "TSAT": {
+      "name": "Transferrin Saturation",
+      "units": [
+        "%"
+      ],
+      "optimal": {
+        "min": 24,
+        "max": 35,
+        "unit": "%"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "in_range",
+      "note": "Percentage of transferrin bound to iron; reflects iron transport and availability.",
+      "sex_specific": null
+    },
+    "S-folate": {
+      "name": "Serum Folate (Vitamin B9)",
+      "units": [
+        "nmol/L",
+        "ng/mL",
+        "ug/L"
+      ],
+      "optimal": {
+        "min": 34,
+        "max": 61,
+        "unit": "nmol/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "higher_better",
+      "note": "Low folate associated with substantial rise in all-cause mortality (Peng et al., 2016).",
+      "sex_specific": null
+    },
+    "S-B12": {
+      "name": "Serum Vitamin B12",
+      "units": [
+        "pmol/L",
+        "pg/mL",
+        "ng/L"
+      ],
+      "optimal": {
+        "min": 402,
+        "max": 811,
+        "unit": "pmol/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "higher_better",
+      "note": "Total serum B12; essential for red blood cell formation, neurological function, and DNA synthesis.",
+      "sex_specific": null
+    },
+    "S-holoTC": {
+      "name": "Holotranscobalamin (Active B12)",
+      "units": [
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 54,
+        "max": 188,
+        "unit": "pmol/L"
+      },
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "higher_better",
+      "note": "Metabolically active form of vitamin B12; more specific indicator of B12 adequacy than total B12.",
+      "sex_specific": null
+    },
+    "P-homocysteine": {
+      "name": "Plasma Homocysteine",
+      "units": [
+        "umol/L",
+        "mg/dL",
+        "mg/L"
+      ],
+      "optimal": {
+        "min": 5,
+        "max": 7.2,
+        "unit": "umol/L"
+      },
+      "borderline": {
+        "min": 7.2,
+        "max": 9
+      },
+      "abnormal_high": 9,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Elevated homocysteine correlates with increased all-cause mortality and rises naturally with age; Peter Attia target <9, OptimalDX 5-7.2.",
+      "sex_specific": null
+    },
+    "S-25-OH-D": {
+      "name": "25-Hydroxyvitamin D",
+      "units": [
+        "ng/mL",
+        "ug/L",
+        "nmol/L"
+      ],
+      "optimal": {
+        "min": 50,
+        "max": 90,
+        "unit": "ng/mL"
+      },
+      "borderline": {
+        "min": 30,
+        "max": 50
+      },
+      "abnormal_high": null,
+      "abnormal_low": 30,
+      "direction": "higher_better",
+      "note": "Circulating vitamin D status; associated with longevity and disease prevention; Peter Attia 30-80, OptimalDX 50-90.",
+      "sex_specific": null
+    },
+    "S-TSH": {
+      "name": "TSH (Thyroid Stimulating Hormone)",
+      "units": [
+        "µIU/mL",
+        "mIU/L"
+      ],
+      "optimal": {
+        "min": 1.0,
+        "max": 2.5,
+        "unit": "µIU/mL"
+      },
+      "borderline": {
+        "min_low": 0.5,
+        "max_low": 1.0,
+        "min_high": 2.5,
+        "max_high": 4.2
+      },
+      "standard_lab_normal": {
+        "min": 0.27,
+        "max": 4.2,
+        "unit": "µIU/mL"
+      },
+      "reduced_mortality_range": {
+        "min": 1.2,
+        "max": 2.3,
+        "unit": "µIU/mL",
+        "source": "Xu et al. 2023"
+      },
+      "abnormal_high": 4.2,
+      "abnormal_low": 0.27,
+      "direction": "in_range_better",
+      "note": "Pituitary signal indicating how much thyroid hormone is requested; inverted U-shaped relationship with mortality. TSH naturally increases with aging.",
+      "sex_specific": null
+    },
+    "S-fT3": {
+      "name": "Free Triiodothyronine (fT3)",
+      "units": [
+        "pg/mL",
+        "ng/L",
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 2.8,
+        "max": 4.0,
+        "unit": "pg/mL"
+      },
+      "borderline": {
+        "min": 2.0,
+        "max": 4.4,
+        "unit": "pg/mL"
+      },
+      "abnormal_high": 4.4,
+      "abnormal_low": 2.0,
+      "direction": "in_range_better",
+      "note": "The active thyroid hormone driving metabolism (the 'gas pedal'); fT3 naturally decreases with age.",
+      "sex_specific": null
+    },
+    "S-fT4": {
+      "name": "Free Thyroxine (fT4)",
+      "units": [
+        "ng/dL",
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 0.97,
+        "max": 1.4,
+        "unit": "ng/dL"
+      },
+      "borderline": {
+        "min": 0.93,
+        "max": 1.7,
+        "unit": "ng/dL"
+      },
+      "mortality_associated_range": {
+        "min": 0.98,
+        "max": 1.13,
+        "unit": "ng/dL",
+        "source": "Xu et al. 2023, n=134,346"
+      },
+      "abnormal_high": 1.7,
+      "abnormal_low": 0.93,
+      "direction": "in_range_better",
+      "note": "Circulating thyroid hormone that must be converted to T3 for metabolic function; both extremes associated with increased mortality.",
+      "sex_specific": null
+    },
+    "S-rT3": {
+      "name": "Reverse Triiodothyronine (rT3)",
+      "units": [
+        "ng/dL",
+        "pg/mL",
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 10,
+        "max": 20,
+        "unit": "ng/dL"
+      },
+      "borderline": {
+        "min": 8,
+        "max": 25,
+        "unit": "ng/dL"
+      },
+      "attia_recommendation": "<12 ng/dL",
+      "rupa_recommendation": "<15 ng/dL",
+      "abnormal_high": 25,
+      "abnormal_low": 8,
+      "direction": "lower_better",
+      "note": "Inactive metabolite of T4 useful for differentiating euthyroid sick syndrome from central hypothyroidism; optimal range applies to LC/MS-MS method.",
+      "sex_specific": null
+    },
+    "S-TPOAb": {
+      "name": "Thyroid Peroxidase Antibodies (TPOAb)",
+      "units": [
+        "IU/mL",
+        "kIU/L"
+      ],
+      "optimal": {
+        "min": 0,
+        "max": 34,
+        "unit": "IU/mL"
+      },
+      "borderline": null,
+      "abnormal_high": 34,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Autoimmune thyroid marker; elevated levels suggest Hashimoto's or autoimmune thyroiditis and predict increased future hypothyroidism risk.",
+      "sex_specific": null
+    },
+    "S-TRAb": {
+      "name": "Thyrotropin Receptor Antibodies (TRAb)",
+      "units": [
+        "IU/L"
+      ],
+      "optimal": {
+        "min": 0,
+        "max": 0.55,
+        "unit": "IU/L"
+      },
+      "borderline": {
+        "min": 0.55,
+        "max": 1.75,
+        "unit": "IU/L"
+      },
+      "abnormal_high": 1.75,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Autoantibody that distinguishes Graves' disease from thyroiditis and other causes of thyrotoxicosis.",
+      "sex_specific": null
+    },
+    "S-TST": {
+      "name": "Total Testosterone",
+      "units": [
+        "ng/dL",
+        "ng/mL",
+        "nmol/L"
+      ],
+      "optimal": {
+        "min": 500,
+        "max": 1100,
+        "unit": "ng/dL"
+      },
+      "borderline": {
+        "min": 213,
+        "max": 300,
+        "unit": "ng/dL"
+      },
+      "clinical_normal": {
+        "min": 264,
+        "max": 916,
+        "unit": "ng/dL"
+      },
+      "treatment_threshold": "≥300 ng/dL (AUA)",
+      "functional_range": {
+        "min": 350,
+        "max": 1000,
+        "unit": "ng/dL",
+        "source": "Peter Attia"
+      },
+      "abnormal_high": 1100,
+      "abnormal_low": 213,
+      "direction": "higher_better",
+      "note": "Primary male sex hormone regulating muscle mass, bone density, libido, and red blood cell production; <213 ng/dL associated with increased all-cause mortality.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 500,
+          "optimal_max": 1100,
+          "unit": "ng/dL"
+        },
+        "female": {
+          "note": "Separate ranges exist but not detailed on source page"
+        }
+      }
+    },
+    "fTST": {
+      "name": "Free Testosterone (calculated, Vermeulen method)",
+      "units": [
+        "pg/mL",
+        "ng/dL",
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 100,
+        "max": 224,
+        "unit": "pg/mL"
+      },
+      "borderline": {
+        "min": 46,
+        "max": 100,
+        "unit": "pg/mL"
+      },
+      "standard_lab_range": {
+        "min": 46,
+        "max": 224,
+        "unit": "pg/mL"
+      },
+      "clinical_minimum": ">63.45 pg/mL (European Academy of Andrology)",
+      "abnormal_high": 224,
+      "abnormal_low": 46,
+      "direction": "higher_better",
+      "note": "Free testosterone represents ~2% of total testosterone and is more clinically relevant than total testosterone when SHBG is abnormal.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 100,
+          "optimal_max": 224,
+          "unit": "pg/mL"
+        },
+        "female": {
+          "note": "Separate ranges exist but not detailed on source page"
+        }
+      }
+    },
+    "S-SHBG": {
+      "name": "Sex Hormone-Binding Globulin (SHBG)",
+      "units": [
+        "nmol/L",
+        "µg/dL"
+      ],
+      "optimal": {
+        "min": 25,
+        "max": 46,
+        "unit": "nmol/L"
+      },
+      "borderline": {
+        "min": 16.5,
+        "max": 55.9,
+        "unit": "nmol/L"
+      },
+      "attia_recommendation": "<60 nmol/L",
+      "optimaldx_recommendation": "40-46 nmol/L",
+      "abnormal_high": 55.9,
+      "abnormal_low": 16.5,
+      "direction": "in_range_better",
+      "note": "Hepatic protein that binds sex hormones, regulating their tissue availability and bioactivity; low SHBG linked to insulin resistance/obesity, high SHBG linked to aging/hyperthyroidism/liver disease.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 25,
+          "optimal_max": 46,
+          "unit": "nmol/L"
+        },
+        "female": {
+          "note": "Separate ranges differ from males but not detailed on source page"
+        }
+      }
+    },
+    "S-DHEAS": {
+      "name": "DHEA Sulfate (DHEAS)",
+      "units": [
+        "µmol/L",
+        "µg/dL"
+      ],
+      "optimal": null,
+      "borderline": null,
+      "abnormal_high": null,
+      "abnormal_low": null,
+      "direction": "higher_better",
+      "note": "Serum hormone biomarker associated with longevity and healthy aging outcomes; sex-specific ranges reflect hormonal differences between males and females.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 9.5,
+          "optimal_max": 18.73,
+          "unit": "µmol/L",
+          "source": "OptimalDX"
+        },
+        "female": {
+          "optimal_min": 7.42,
+          "optimal_max": 10.53,
+          "unit": "µmol/L",
+          "source": "OptimalDX"
+        }
+      }
+    },
+    "S-estradiol": {
+      "name": "Estradiol (E2)",
+      "units": [
+        "pg/mL",
+        "pmol/L"
+      ],
+      "optimal": {
+        "min": 24,
+        "max": 41,
+        "unit": "pg/mL",
+        "applies_to": "male"
+      },
+      "borderline": {
+        "min": 11.3,
+        "max": 43.3,
+        "unit": "pg/mL",
+        "applies_to": "male"
+      },
+      "abnormal_high": 43.3,
+      "abnormal_low": 11.3,
+      "direction": "in_range_better",
+      "note": "Primary estrogen produced by ovaries in females and via testosterone aromatization in males; essential for bone health, libido, and sexual function.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 24,
+          "optimal_max": 41,
+          "abnormal_low": 11.3,
+          "abnormal_high": 43.3,
+          "unit": "pg/mL"
+        },
+        "female": {
+          "note": "Ranges vary by menstrual cycle phase; post-menopausal significantly lower than reproductive years; peaks near ovulation"
+        }
+      }
+    },
+    "S-FSH": {
+      "name": "Follicle Stimulating Hormone (FSH)",
+      "units": [
+        "IU/L"
+      ],
+      "optimal": {
+        "min": 1.6,
+        "max": 10,
+        "unit": "IU/L",
+        "applies_to": "male"
+      },
+      "borderline": {
+        "min_low": 1.5,
+        "max_low": 1.6,
+        "min_high": 10,
+        "max_high": 12.4,
+        "unit": "IU/L"
+      },
+      "standard_lab_range": {
+        "min": 1.5,
+        "max": 12.4,
+        "unit": "IU/L"
+      },
+      "abnormal_high": 12.4,
+      "abnormal_low": 1.5,
+      "direction": "in_range_better",
+      "note": "Pituitary hormone that stimulates egg maturation in women and sperm production in men; low FSH suggests reduced hypothalamic/pituitary drive, high FSH suggests reduced gonadal feedback.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 1.6,
+          "optimal_max": 10,
+          "unit": "IU/L"
+        },
+        "female": {
+          "note": "Specific numerical ranges not provided; FSH rises physiologically with perimenopause and menopause"
+        }
+      }
+    },
+    "S-LH": {
+      "name": "Luteinizing Hormone (LH)",
+      "units": [
+        "IU/L",
+        "mIU/mL"
+      ],
+      "optimal": {
+        "min": 1.7,
+        "max": 7.0,
+        "unit": "IU/L",
+        "applies_to": "male"
+      },
+      "borderline": {
+        "min_low": 1.5,
+        "max_low": 1.7,
+        "min_high": 7.0,
+        "max_high": 8.6,
+        "unit": "IU/L"
+      },
+      "abnormal_high": 8.6,
+      "abnormal_low": 1.5,
+      "direction": "in_range_better",
+      "note": "LH stimulates testosterone production in males and supports ovarian function/ovulation in females; low LH with low testosterone indicates secondary hypogonadism, elevated LH with low testosterone suggests primary testicular dysfunction.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 1.7,
+          "optimal_max": 7.0,
+          "unit": "IU/L"
+        },
+        "female": {
+          "note": "Interpretation requires cycle phase and menopausal status context"
+        }
+      }
+    },
+    "S-prolactin": {
+      "name": "Prolactin",
+      "units": [
+        "ng/mL"
+      ],
+      "optimal": {
+        "min": 4.5,
+        "max": 10,
+        "unit": "ng/mL",
+        "applies_to": "male"
+      },
+      "borderline": {
+        "min": 2.1,
+        "max": 17.7,
+        "unit": "ng/mL"
+      },
+      "optimaldx_recommendation": "2-10 ng/mL",
+      "abnormal_high": 17.7,
+      "abnormal_low": 2.1,
+      "direction": "in_range_better",
+      "note": "Pituitary hormone primarily known for lactation; in males and nonpregnant women, levels should remain low for optimal health; elevated levels often from prolactinoma, antipsychotics, antidepressants, opioids, or hypothyroidism.",
+      "sex_specific": {
+        "male": {
+          "optimal_min": 4.5,
+          "optimal_max": 10,
+          "unit": "ng/mL"
+        },
+        "female": {
+          "note": "Female ranges referenced but not detailed on source page"
+        }
+      }
+    },
+    "S-tPSA": {
+      "name": "Total Prostate-Specific Antigen (tPSA)",
+      "units": [
+        "ng/mL",
+        "µg/L"
+      ],
+      "optimal": {
+        "min": 0,
+        "max": 0.45,
+        "unit": "ng/mL"
+      },
+      "borderline": null,
+      "abnormal_high": 0.45,
+      "abnormal_low": null,
+      "direction": "lower_better",
+      "note": "Per Peter Attia, maintaining tPSA below 0.45 ng/mL supports prostate health and longevity in males; source page marked as work-in-progress.",
+      "sex_specific": {
+        "male": {
+          "optimal_max": 0.45,
+          "unit": "ng/mL"
+        },
+        "female": null
+      }
+    }
+  },
+  "calculations": {
+    "HOMA-IR": {
+      "name": "Homeostatic Model Assessment of Insulin Resistance",
+      "formula": "HOMA-IR = (fasting glucose [mg/dL] × fasting insulin [uIU/mL]) / 405  (or glucose [mmol/L] × insulin [uIU/mL] / 22.5)",
+      "inputs": [
+        "fasting glucose (mg/dL or mmol/L)",
+        "fasting insulin (uIU/mL, mIU/L, pmol/L, or ug/L)"
+      ],
+      "unit": "index (unitless)",
+      "optimal": {
+        "min": 0,
+        "max": 1.5
+      },
+      "abnormal_high": 2.0,
+      "thresholds": {
+        "peter_attia_optimal_max": 1.0,
+        "nafld_risk": 1.79,
+        "metabolic_syndrome": 1.85,
+        "metabolic_syndrome_males": 2.0,
+        "diabetes": 3.63
+      },
+      "direction": "lower_better",
+      "note": "Surrogate for insulin resistance; poor correlation with gold-standard glucose clamp (r=-0.60). HOMA2-IR is more accurate."
+    },
+    "QUICKI": {
+      "name": "Quantitative Insulin Sensitivity Check Index",
+      "formula": "QUICKI = 1 / (log10(fasting insulin [uIU/mL]) + log10(fasting glucose [mg/dL]))",
+      "inputs": [
+        "fasting glucose (mg/dL or mmol/L)",
+        "fasting insulin (uIU/mL, mIU/L, pmol/L, or ug/L)"
+      ],
+      "unit": "index (0.25-0.45)",
+      "optimal": {
+        "min": 0.37,
+        "max": 0.45
+      },
+      "abnormal_low": 0.35,
+      "thresholds": {
+        "diabetes_likely": 0.3,
+        "insulin_resistance_males": 0.343,
+        "nafld_males": 0.347,
+        "metabolic_syndrome": 0.357,
+        "suboptimal": 0.35
+      },
+      "direction": "higher_better",
+      "note": "Insulin sensitivity index; correlates well with glucose clamp (r=0.78)."
+    },
+    "TyG": {
+      "name": "Triglyceride-Glucose Index",
+      "formula": "TyG = ln(triglycerides [mg/dL] × glucose [mg/dL] / 2)",
+      "inputs": [
+        "triglycerides (mg/dL or mmol/L)",
+        "fasting glucose (mg/dL or mmol/L)"
+      ],
+      "unit": "index (unitless)",
+      "optimal": {
+        "min": 0,
+        "max": 4.5
+      },
+      "abnormal_high": 4.7,
+      "thresholds": {
+        "low_risk": 4.0,
+        "optimal_max": 4.5,
+        "sanchez_garcia_2020": 4.7,
+        "high_risk": 5.6
+      },
+      "direction": "lower_better",
+      "note": "Inexpensive non-insulin surrogate marker of insulin resistance."
+    },
+    "TyG-BMI": {
+      "name": "Triglyceride-Glucose Index times BMI",
+      "formula": "TyG-BMI = BMI × TyG, where TyG = ln(triglycerides [mg/dL] × glucose [mg/dL] / 2) and BMI = weight[kg] / height[m]^2",
+      "inputs": [
+        "weight (kg or lb)",
+        "height (cm or m)",
+        "triglycerides (mg/dL or mmol/L)",
+        "fasting glucose (mg/dL or mmol/L)"
+      ],
+      "unit": "index (unitless)",
+      "optimal": {
+        "min": 0,
+        "max": 110
+      },
+      "abnormal_high": 115,
+      "thresholds": {
+        "steatosis_ultrasound_males": 102,
+        "steatosis_severity_males": [
+          115,
+          140
+        ],
+        "significant_fibrosis_males": 126
+      },
+      "direction": "lower_better",
+      "note": "Predicts NAFLD/hepatic steatosis (CAP threshold >=248 dB/m, >=5% hepatic fat)."
+    },
+    "C-peptide-insulin-ratio": {
+      "name": "C-peptide / Insulin molar ratio",
+      "formula": "C-peptide [nmol/L] / Insulin [pmol/L]  (both converted to molar units)",
+      "inputs": [
+        "C-peptide (ng/mL, ug/L, nmol/L, or pmol/L)",
+        "insulin (uIU/mL, mIU/L, pmol/L, or ug/L)"
+      ],
+      "unit": "mol/mol",
+      "optimal": {
+        "min": 8,
+        "max": 17
+      },
+      "direction": "in_range",
+      "note": "Measures relationship between pancreatic insulin secretion and hepatic insulin clearance. Detects exogenous insulin use, impaired liver insulin extraction, reduced kidney C-peptide clearance."
+    },
+    "eGFRcr": {
+      "name": "Estimated GFR from creatinine (CKD-EPI Cr 2021, race-free)",
+      "formula": "CKD-EPI 2021 race-free creatinine equation: 142 × min(Scr/k, 1)^a × max(Scr/k, 1)^-1.200 × 0.9938^age × (1.012 if female), where k=0.7 (F) or 0.9 (M), a=-0.241 (F) or -0.302 (M), Scr in mg/dL",
+      "inputs": [
+        "serum creatinine (umol/L, mg/dL, or mg/L)",
+        "age (years)",
+        "gender"
+      ],
+      "unit": "mL/min/1.73m^2",
+      "optimal": {
+        "min": 90,
+        "max": 130
+      },
+      "abnormal_low": 60,
+      "thresholds": {
+        "G1_normal": [
+          90,
+          130
+        ],
+        "G2_mild": [
+          60,
+          90
+        ],
+        "G3a": [
+          45,
+          60
+        ],
+        "G3b": [
+          30,
+          45
+        ],
+        "G4_severe": [
+          15,
+          30
+        ],
+        "G5_failure": [
+          0,
+          15
+        ]
+      },
+      "direction": "higher_better",
+      "note": "Affected by muscle mass, meat/creatine intake, exercise, sarcopenia, immobility."
+    },
+    "eGFRcys": {
+      "name": "Estimated GFR from cystatin C (CKD-EPI Cystatin C 2012)",
+      "formula": "CKD-EPI 2012 cystatin C equation: 133 × min(Scys/0.8, 1)^-0.499 × max(Scys/0.8, 1)^-1.328 × 0.996^age × (0.932 if female), Scys in mg/L",
+      "inputs": [
+        "cystatin C (mg/L or mg/dL)",
+        "age (years)",
+        "gender"
+      ],
+      "unit": "mL/min/1.73m^2",
+      "optimal": {
+        "min": 90,
+        "max": 130
+      },
+      "abnormal_low": 60,
+      "thresholds": {
+        "G1_normal": [
+          90,
+          130
+        ],
+        "G2_mild": [
+          60,
+          90
+        ],
+        "G3a": [
+          45,
+          60
+        ],
+        "G3b": [
+          30,
+          45
+        ],
+        "G4_severe": [
+          15,
+          30
+        ],
+        "G5_failure": [
+          0,
+          15
+        ]
+      },
+      "direction": "higher_better",
+      "note": "Independent of muscle mass. Affected by thyroid function, chronic inflammation, corticosteroids, obesity."
+    },
+    "eGFRcr-cys": {
+      "name": "Combined creatinine + cystatin C eGFR (CKD-EPI Cr-Cys 2021)",
+      "formula": "CKD-EPI 2021 combined creatinine-cystatin equation, race-free",
+      "inputs": [
+        "serum creatinine",
+        "cystatin C",
+        "age",
+        "gender"
+      ],
+      "unit": "mL/min/1.73m^2",
+      "optimal": {
+        "min": 90,
+        "max": 130
+      },
+      "abnormal_low": 60,
+      "direction": "higher_better",
+      "note": "Most accurate eGFR estimate when both markers available."
+    },
+    "eGFRdiff": {
+      "name": "Difference between cystatin and creatinine eGFR",
+      "formula": "eGFRdiff = eGFRcys - eGFRcr",
+      "inputs": [
+        "eGFRcys",
+        "eGFRcr"
+      ],
+      "unit": "mL/min/1.73m^2",
+      "optimal": {
+        "min": -15,
+        "max": 15
+      },
+      "direction": "in_range",
+      "note": "Assesses concordance of two independent kidney function estimates. Negative discordance (<-15) suggests muscle mass bias or non-GFR factors; positive discordance (>+15) associated with lower mortality risk. Use only during stable kidney function."
+    },
+    "uACR": {
+      "name": "Urine Albumin-to-Creatinine Ratio",
+      "formula": "uACR = urine albumin [mg/L] / urine creatinine [mg/dL]  (or directly mg albumin / g creatinine)",
+      "inputs": [
+        "urine albumin",
+        "urine creatinine"
+      ],
+      "unit": "mg/g",
+      "optimal": {
+        "min": 0,
+        "max": 30
+      },
+      "abnormal_high": 30,
+      "thresholds": {
+        "A1_normal": [
+          0,
+          30
+        ],
+        "A2_moderate": [
+          30,
+          300
+        ],
+        "A3_severe": [
+          300,
+          null
+        ]
+      },
+      "direction": "lower_better",
+      "note": "Early marker of kidney damage; strong predictor of CV and renal outcomes (KDIGO 2024)."
+    },
+    "uPCR": {
+      "name": "Urine Protein-to-Creatinine Ratio",
+      "formula": "uPCR = urine protein [mg/dL] / urine creatinine [mg/dL]",
+      "inputs": [
+        "urine protein",
+        "urine creatinine"
+      ],
+      "unit": "mg/g",
+      "optimal": {
+        "min": 0,
+        "max": 150
+      },
+      "abnormal_high": 150,
+      "thresholds": {
+        "normal": [
+          0,
+          150
+        ],
+        "moderate": [
+          150,
+          500
+        ],
+        "severe": [
+          500,
+          null
+        ]
+      },
+      "direction": "lower_better",
+      "note": "Detects total proteinuria; complements uACR when non-albumin proteinuria suspected."
+    },
+    "FIB-3": {
+      "name": "Fibrosis-3 Index",
+      "formula": "FIB-3 (Ishiba et al.): uses AST, ALT, and platelets; improved alternative to FIB-4 (does not include age). Approximate form: (AST/ALT) / sqrt(PLT) variant; refer to source for exact coefficients.",
+      "inputs": [
+        "AST (IU/L)",
+        "ALT (IU/L)",
+        "platelets (10^9/L)"
+      ],
+      "unit": "index",
+      "optimal": {
+        "min": 0,
+        "max": 1.6
+      },
+      "abnormal_high": 1.89,
+      "thresholds": {
+        "optimal_max": 1.6,
+        "F3_possible": 1.89,
+        "F3_masld": 3.41
+      },
+      "direction": "lower_better",
+      "note": "Liver fibrosis estimator without age adjustment; alternative to FIB-4 and APRI."
+    },
+    "FLI": {
+      "name": "Fatty Liver Index",
+      "formula": "FLI = (e^L / (1 + e^L)) × 100, where L = 0.953×ln(TG) + 0.139×BMI + 0.718×ln(GGT) + 0.053×waist - 15.745  (TG in mg/dL, GGT in U/L, waist in cm)",
+      "inputs": [
+        "weight (kg)",
+        "height (cm)",
+        "waist (cm)",
+        "triglycerides (mg/dL)",
+        "GGT (IU/L)"
+      ],
+      "unit": "score 0-100",
+      "optimal": {
+        "min": 0,
+        "max": 30
+      },
+      "abnormal_high": 60,
+      "thresholds": {
+        "unlikely": [
+          0,
+          30
+        ],
+        "possible": [
+          30,
+          60
+        ],
+        "likely": [
+          60,
+          100
+        ],
+        "tian_2022_males": 61
+      },
+      "direction": "lower_better",
+      "note": "Predicts hepatic steatosis. Cutoffs apply to European populations."
+    },
+    "ANI": {
+      "name": "ALD/NAFLD Index",
+      "formula": "ANI (Dunn et al. 2006): uses AST, ALT, MCV, BMI, gender to distinguish alcoholic vs non-alcoholic fatty liver",
+      "inputs": [
+        "AST (IU/L)",
+        "ALT (IU/L)",
+        "MCV (fL)",
+        "weight",
+        "height",
+        "gender"
+      ],
+      "unit": "index",
+      "optimal": {
+        "min": -2.2,
+        "max": 2.2
+      },
+      "direction": "in_range",
+      "thresholds": {
+        "NAFLD": [
+          null,
+          -2.2
+        ],
+        "mixed": [
+          -2.2,
+          2.2
+        ],
+        "ALD": [
+          2.2,
+          null
+        ]
+      },
+      "note": "Distinguishes Alcoholic from Nonalcoholic Fatty Liver Disease. Useful when alcohol history unclear; short-term abstinence does not significantly alter."
+    },
+    "LSS": {
+      "name": "Liver Stiffness Score",
+      "formula": "LSS (Sun et al. 2024): uses weight, glucose, AST, platelets, albumin, race",
+      "inputs": [
+        "weight",
+        "glucose",
+        "AST",
+        "platelets",
+        "albumin",
+        "race"
+      ],
+      "unit": "score",
+      "optimal": {
+        "min": 0,
+        "max": 7.0
+      },
+      "abnormal_high": 7.3,
+      "direction": "lower_better",
+      "note": "One of the best models to predict liver fibrosis (F2-F4 staging)."
+    },
+    "R-Factor": {
+      "name": "R-Factor (Liver Injury Pattern)",
+      "formula": "R = (ALT/ULN_ALT) / (ALP/ULN_ALP); simplified: ALT [IU/L] / ALP [IU/L]",
+      "inputs": [
+        "ALT (IU/L)",
+        "ALP (IU/L)"
+      ],
+      "unit": "ratio",
+      "optimal": null,
+      "direction": "pattern",
+      "thresholds": {
+        "cholestatic": [
+          null,
+          2
+        ],
+        "mixed": [
+          2,
+          5
+        ],
+        "hepatocellular": [
+          5,
+          null
+        ]
+      },
+      "note": "Distinguishes acute liver injury type. Used when drug-induced liver injury (DILI) suspected."
+    },
+    "DT-Bili": {
+      "name": "Direct/Total Bilirubin Ratio",
+      "formula": "DT-Bili = direct (conjugated) bilirubin / total bilirubin",
+      "inputs": [
+        "direct bilirubin (mg/dL or umol/L)",
+        "total bilirubin (mg/dL or umol/L)"
+      ],
+      "unit": "ratio",
+      "direction": "pattern",
+      "thresholds": {
+        "pre_hepatic": [
+          null,
+          0.2
+        ],
+        "hepatocellular": [
+          0.2,
+          0.5
+        ],
+        "cholestatic": [
+          0.5,
+          null
+        ]
+      },
+      "note": "Differentiates between types of jaundice and liver injury patterns."
+    },
+    "FT3-FT4-ratio": {
+      "name": "Free T3 / Free T4 molar ratio",
+      "formula": "FT3/FT4 molar ratio = (FT3 [pg/mL] × 0.001536) / (FT4 [ng/dL] × 0.01285)",
+      "inputs": [
+        "fT3 (pg/mL, ng/L, or pmol/L)",
+        "fT4 (ng/dL or pmol/L)"
+      ],
+      "unit": "mol/mol",
+      "optimal": {
+        "min": 0.29,
+        "max": 0.38
+      },
+      "abnormal_low": 0.27,
+      "thresholds": {
+        "consensus_optimal": [
+          0.29,
+          0.38
+        ],
+        "healthy_range": [
+          0.27,
+          0.46
+        ],
+        "increased_mortality": 0.44
+      },
+      "direction": "higher_better",
+      "note": "Crude proxy for peripheral T4-to-T3 conversion (deiodinase activity)."
+    },
+    "fT3-rT3-ratio": {
+      "name": "Free T3 / Reverse T3 ratio",
+      "formula": "(fT3 [pg/mL] / rT3 [ng/dL]) × 100",
+      "inputs": [
+        "fT3 (pg/mL)",
+        "rT3 (ng/dL)"
+      ],
+      "unit": "ratio",
+      "optimal": {
+        "min": 10,
+        "max": 28
+      },
+      "abnormal_low": 10,
+      "abnormal_high": 28,
+      "direction": "higher_better",
+      "note": "Balance of T4 activation (to T3) vs inactivation (to rT3). Low ratio suggests metabolic stress, inflammation, or organ dysfunction. High ratio (with low PTFQI) may suggest central hypothyroidism."
+    },
+    "PTFQI": {
+      "name": "Parametric Thyroid Feedback Quantile Index",
+      "formula": "PTFQI = cdfFT4(FT4) - (1 - cdfTSH(ln TSH)); based on Kratzsch et al. 2005 reference distribution parameters",
+      "inputs": [
+        "TSH (uIU/mL)",
+        "fT4 (ng/dL or pmol/L)"
+      ],
+      "unit": "index (dimensionless)",
+      "optimal": {
+        "min": -0.4,
+        "max": 0.4
+      },
+      "abnormal_low": -0.7,
+      "abnormal_high": 0.7,
+      "thresholds": {
+        "preferred": [
+          -0.4,
+          0.4
+        ],
+        "reference": [
+          -0.7,
+          0.7
+        ]
+      },
+      "direction": "in_range",
+      "note": "Pituitary TSH sensitivity to free T4. Low = TSH suppression (possible central hypothyroidism); high = subclinical hypothyroidism or reduced pituitary sensitivity."
+    },
+    "PTFQI-FT3": {
+      "name": "PTFQI based on FT3",
+      "formula": "PTFQI variant using FT3 instead of FT4; based on Kratzsch et al. (2005) distribution parameters",
+      "inputs": [
+        "TSH (uIU/mL)",
+        "fT3 (pg/mL, ng/L, or pmol/L)"
+      ],
+      "unit": "index",
+      "optimal": {
+        "min": -0.4,
+        "max": 0.4
+      },
+      "abnormal_low": -0.7,
+      "abnormal_high": 0.7,
+      "direction": "in_range",
+      "note": "Newer, less validated. Clinical value debated due to unmeasured local T3 generation in hypothalamus/pituitary."
+    },
+    "TSHI": {
+      "name": "Thyroid Feedback Quantile-based Index (TSH Index, Jostel)",
+      "formula": "TSHI = ln(TSH [mIU/L]) + 0.1345 × FT4 [pmol/L]  (Jostel et al. 2009)",
+      "inputs": [
+        "TSH (uIU/mL or mIU/L)",
+        "fT4 (ng/dL or pmol/L)"
+      ],
+      "unit": "index",
+      "optimal": {
+        "min": 1.69,
+        "max": 3.71
+      },
+      "abnormal_low": 1.35,
+      "abnormal_high": 4.05,
+      "thresholds": {
+        "reference": [
+          1.35,
+          4.05
+        ],
+        "optimal": [
+          1.69,
+          3.71
+        ],
+        "central_hypothyroidism": [
+          null,
+          1.35
+        ],
+        "subclinical_hypothyroidism": [
+          4.05,
+          null
+        ]
+      },
+      "direction": "in_range",
+      "note": "Pituitary TSH sensitivity to free T4. Less reliable at extreme hormone values."
+    },
+    "SPINA-GD": {
+      "name": "SPINA-GD (Maximum Deiodinase Activity)",
+      "formula": "SPINA-GD = (beta31 × (KM1 + FT4) × FT3) / (alpha31 × FT4); empirical constants from Dietrich et al. 2012/2016",
+      "inputs": [
+        "fT4 (pmol/L)",
+        "fT3 (pmol/L)"
+      ],
+      "unit": "nmol/s",
+      "optimal": {
+        "min": 25,
+        "max": 35
+      },
+      "abnormal_low": 20,
+      "abnormal_high": 60,
+      "thresholds": {
+        "reference": [
+          20,
+          60
+        ],
+        "optimal": [
+          25,
+          35
+        ]
+      },
+      "direction": "in_range",
+      "note": "Estimated maximum peripheral T4-to-T3 conversion accounting for nonlinear enzyme kinetics."
+    },
+    "SPINA-GT": {
+      "name": "SPINA-GT (Thyroid Secretory Capacity)",
+      "formula": "SPINA-GT = (beta_T × (DT + TSH) × (1 + K41×TBG + K42×TBPA) × FT4) / (alpha_T × TSH); empirical constants from Dietrich et al.",
+      "inputs": [
+        "TSH (mIU/L)",
+        "fT4 (pmol/L)"
+      ],
+      "unit": "pmol/s",
+      "optimal": {
+        "min": 2.32,
+        "max": 7.76
+      },
+      "abnormal_low": 1.41,
+      "abnormal_high": 8.67,
+      "thresholds": {
+        "reference": [
+          1.41,
+          8.67
+        ],
+        "optimal": [
+          2.32,
+          7.76
+        ]
+      },
+      "direction": "in_range",
+      "note": "Estimated maximum thyroid hormone production capacity under TSH stimulation. Not sensitive to secondary (pituitary) disorders. Low: primary hypothyroidism/Hashimoto. High: Graves'/hyperthyroidism."
+    },
+    "TAG-HDL-ratio": {
+      "name": "Triglycerides / HDL ratio",
+      "formula": "TG/HDL = triglycerides [mg/dL] / HDL [mg/dL]",
+      "inputs": [
+        "triglycerides (mg/dL)",
+        "HDL (mg/dL)"
+      ],
+      "unit": "ratio (mg/mg)",
+      "optimal": {
+        "min": 0,
+        "max": 1.5
+      },
+      "abnormal_high": 1.5,
+      "thresholds": {
+        "peter_attia_optimal": 1.0,
+        "lustig_optimal": 1.5,
+        "baneu_2024_males": 2.8,
+        "high_risk": 2.5,
+        "very_high_risk": 10
+      },
+      "direction": "lower_better",
+      "note": "Surrogate marker of insulin resistance, NAFLD and atherogenic dyslipidemia."
+    },
+    "RW-ApoB": {
+      "name": "Risk-Weighted ApoB",
+      "formula": "RW-ApoB combines ApoB with weighted contributions of TRL/remnant (from TG) and Lp(a); per Michaela Rehman's original calculator",
+      "inputs": [
+        "triglycerides (mg/dL)",
+        "Lp(a) (mg/dL or nmol/L)",
+        "ApoB (mg/dL)"
+      ],
+      "unit": "mg/dL",
+      "optimal": {
+        "min": 0,
+        "max": 30
+      },
+      "abnormal_high": 70,
+      "thresholds": {
+        "zero_risk": [
+          0,
+          30
+        ],
+        "low_risk": [
+          30,
+          70
+        ],
+        "moderate_risk": [
+          70,
+          100
+        ],
+        "high_risk": [
+          100,
+          null
+        ],
+        "rwapob_com_threshold": 90
+      },
+      "direction": "lower_better",
+      "note": "Best single marker of atherogenic risk accounting for differing CV risk contributions of LDL, TRL/remnant, and Lp(a) particles."
+    },
+    "TT-E2-ratio": {
+      "name": "Total Testosterone / Estradiol ratio (males)",
+      "formula": "TT/E2 = total testosterone [ng/dL] / estradiol [pg/mL]",
+      "inputs": [
+        "total testosterone (ng/dL)",
+        "estradiol (pg/mL)"
+      ],
+      "unit": "(ng/dL)/(pg/mL)",
+      "optimal": {
+        "min": 12,
+        "max": 30
+      },
+      "abnormal_low": 12,
+      "abnormal_high": 30,
+      "direction": "in_range",
+      "note": "Rough proxy for aromatase activity in men. Low (<12): obesity/metabolic syndrome, worse sexual function, inflammatory plaque, worse CVD. High (>30): relative estrogen deficiency, bone density and cerebrovascular risk. Not a molar ratio."
+    }
+  },
+  "interpreters": {
+    "kidney": {
+      "inputs": [
+        "creatinine (serum)",
+        "cystatin C",
+        "urine albumin",
+        "urine creatinine",
+        "urine protein",
+        "age",
+        "gender"
+      ],
+      "calculated": [
+        "eGFRcr",
+        "eGFRcys",
+        "eGFRcr-cys",
+        "eGFRdiff",
+        "uACR",
+        "uPCR"
+      ],
+      "logic": "KDIGO 2024 CKD heatmap: two-dimensional grid of GFR (G1-G5) x Albuminuria (A1-A3) classifies risk as Screen / Treat / Treat-and-refer. eGFRcr-cys is the primary composite estimate. eGFRdiff flags non-GFR distortions (muscle, thyroid, inflammation, meds).",
+      "zones": {
+        "GFR_G1": {
+          "range": [
+            90,
+            130
+          ],
+          "label": "normal or high"
+        },
+        "GFR_G2": {
+          "range": [
+            60,
+            89
+          ],
+          "label": "mildly decreased"
+        },
+        "GFR_G3a": {
+          "range": [
+            45,
+            59
+          ],
+          "label": "mildly to moderately decreased"
+        },
+        "GFR_G3b": {
+          "range": [
+            30,
+            44
+          ],
+          "label": "moderately to severely decreased"
+        },
+        "GFR_G4": {
+          "range": [
+            15,
+            29
+          ],
+          "label": "severely decreased"
+        },
+        "GFR_G5": {
+          "range": [
+            0,
+            15
+          ],
+          "label": "kidney failure"
+        },
+        "ACR_A1": {
+          "range": [
+            0,
+            30
+          ],
+          "label": "normal to mildly increased"
+        },
+        "ACR_A2": {
+          "range": [
+            30,
+            300
+          ],
+          "label": "moderately increased"
+        },
+        "ACR_A3": {
+          "range": [
+            300,
+            null
+          ],
+          "label": "severely increased"
+        }
+      },
+      "additional": "For eGFR<60, applies 4-variable Tangri Kidney Failure Risk Equation for 2/5-year treated kidney failure risk."
+    },
+    "thyroid": {
+      "inputs": [
+        "TSH",
+        "fT4",
+        "fT3",
+        "rT3",
+        "TPOAb",
+        "TRAb"
+      ],
+      "calculated": [
+        "PTFQI",
+        "PTFQI-FT3",
+        "TSHI",
+        "SPINA-GT",
+        "SPINA-GD",
+        "FT3/FT4 ratio",
+        "fT3/rT3 ratio"
+      ],
+      "logic": "Evaluates HPT axis across pituitary sensitivity (PTFQI, TSHI), thyroid secretory capacity (SPINA-GT), peripheral conversion (SPINA-GD, FT3/FT4), and metabolic balance (fT3/rT3). Three-tier classification: Optimal / Suboptimal / Abnormal.",
+      "zones": {
+        "TSH": {
+          "range": [
+            0.3,
+            20
+          ],
+          "optimal": [
+            1,
+            2.5
+          ]
+        },
+        "fT4_ng_dL": {
+          "range": [
+            0.4,
+            3.5
+          ],
+          "optimal": [
+            0.97,
+            1.7
+          ]
+        },
+        "fT3_pg_mL": {
+          "range": [
+            0,
+            8
+          ],
+          "optimal": [
+            2.8,
+            4.4
+          ]
+        },
+        "rT3_ng_dL": {
+          "range": [
+            0,
+            60
+          ],
+          "optimal": [
+            8,
+            24
+          ]
+        }
+      },
+      "patterns": [
+        "Low PTFQI: pituitary over-sensitivity or impaired TSH secretion (possible central hypothyroidism)",
+        "High PTFQI: reduced pituitary sensitivity (subclinical hypothyroidism)",
+        "Elevated SPINA-GT: Graves' disease pattern",
+        "Reduced SPINA-GT: autoimmune thyroiditis",
+        "Low FT3/FT4: poor peripheral conversion (selenium/zinc deficiency, inflammation, stress)"
+      ]
+    },
+    "male_hormones": {
+      "inputs": [
+        "total testosterone",
+        "LH",
+        "FSH",
+        "estradiol",
+        "prolactin",
+        "SHBG",
+        "albumin"
+      ],
+      "calculated": [
+        "free testosterone (Vermeulen)",
+        "TT/E2 ratio"
+      ],
+      "logic": "Three-tier (Optimal/Suboptimal/Abnormal). Pattern recognition distinguishes primary vs secondary hypogonadism (low T + high LH = primary; low T + low/normal LH = secondary). High SHBG identified by low free T with inappropriately normal total T.",
+      "zones": {
+        "total_testosterone_ng_dL": {
+          "suboptimal": [
+            0,
+            300
+          ],
+          "optimal": [
+            500,
+            1100
+          ],
+          "high": [
+            1300,
+            null
+          ]
+        },
+        "FSH": {
+          "low": [
+            0,
+            1.6
+          ],
+          "optimal": [
+            10,
+            12.4
+          ],
+          "high": [
+            25,
+            null
+          ]
+        }
+      },
+      "interpretations": "TT/E2 ratio assesses aromatase activity and relative estrogen dominance."
+    },
+    "glucose_metabolism": {
+      "inputs": [
+        "glucose",
+        "insulin",
+        "C-peptide",
+        "triglycerides",
+        "LDH",
+        "HDL",
+        "HbA1c"
+      ],
+      "calculated": [
+        "HOMA-IR",
+        "HOMA2-IR",
+        "HOMA2-B",
+        "QUICKI",
+        "TyG",
+        "TG/HDL",
+        "C-peptide/insulin ratio"
+      ],
+      "logic": "Multi-index assessment of insulin sensitivity, beta-cell function, and metabolic risk.",
+      "zones": {
+        "HOMA2-IR": {
+          "excessive_sensitivity": [
+            0.4,
+            0.6
+          ],
+          "insulin_resistance": [
+            1.2,
+            1.7
+          ],
+          "pre_diabetes": [
+            1.7,
+            2.7
+          ],
+          "diabetes": [
+            2.7,
+            null
+          ]
+        },
+        "TyG": {
+          "tiers": [
+            4.0,
+            4.5,
+            4.7,
+            5.6
+          ]
+        },
+        "TG_HDL": {
+          "tiers": [
+            1.5,
+            2.5,
+            10
+          ]
+        },
+        "QUICKI": {
+          "range": [
+            0.25,
+            0.45
+          ]
+        },
+        "HOMA-IR": {
+          "tiers": [
+            1.5,
+            1.8,
+            10
+          ]
+        },
+        "LDH": {
+          "metabolic_dysfunction": ">200 IU/L"
+        }
+      }
+    },
+    "liver": {
+      "inputs": [
+        "AST",
+        "ALT",
+        "ALP",
+        "GGT",
+        "total bilirubin",
+        "direct bilirubin",
+        "triglycerides",
+        "glucose",
+        "albumin",
+        "platelets",
+        "MCV",
+        "weight",
+        "height",
+        "waist",
+        "gender"
+      ],
+      "calculated": [
+        "ANI",
+        "R-Factor",
+        "DT-Bili",
+        "TyG-BMI",
+        "FLI",
+        "FIB-3",
+        "LSS"
+      ],
+      "logic": "Differential diagnosis across etiology (ALD vs NAFLD via ANI), injury pattern (R-Factor: hepatocellular vs cholestatic), bilirubin handling (DT-Bili: pre-hepatic/hepatocellular/cholestatic), steatosis (TyG-BMI, FLI), and fibrosis (FIB-3, LSS).",
+      "zones": {
+        "ANI": {
+          "NAFLD": [
+            null,
+            -2.2
+          ],
+          "mixed": [
+            -2.2,
+            2.2
+          ],
+          "ALD": [
+            2.2,
+            null
+          ]
+        },
+        "R_Factor": {
+          "cholestatic": [
+            null,
+            2
+          ],
+          "mixed": [
+            2,
+            5
+          ],
+          "hepatocellular": [
+            5,
+            null
+          ]
+        },
+        "DT_Bili": {
+          "pre_hepatic": [
+            null,
+            0.2
+          ],
+          "hepatocellular": [
+            0.2,
+            0.5
+          ],
+          "cholestatic": [
+            0.5,
+            null
+          ]
+        }
+      }
+    },
+    "iron": {
+      "inputs": [
+        "ferritin (required)",
+        "hsCRP",
+        "albumin",
+        "weight",
+        "MCH",
+        "RDW",
+        "HGB",
+        "MCV",
+        "gender"
+      ],
+      "logic": "Staged severity model: Early (iron stores from corrected ferritin) -> Mid (MCH, RDW abnormalities) -> Late (HGB, MCV clinical anemia). Ferritin corrected for inflammation via hsCRP and albumin.",
+      "zones": {
+        "iron_stores_mg_82kg": {
+          "range": [
+            -350,
+            1492
+          ],
+          "optimal": 759
+        },
+        "MCH_pg": {
+          "range": [
+            23,
+            37
+          ],
+          "optimal": 31.9
+        },
+        "RDW_pct": {
+          "range": [
+            9,
+            18
+          ],
+          "optimal": 12.6
+        },
+        "MCV_fL": {
+          "optimal": [
+            82,
+            92
+          ],
+          "microcytic": "<80",
+          "macrocytic": ">97"
+        }
+      },
+      "interpretations": "Integrates CBC patterns to differentiate iron deficiency from B12/folate deficiency, anemia of chronic disease, hemolysis."
+    },
+    "grip_strength": {
+      "inputs": [
+        "max grip strength (kg or lb)",
+        "weight",
+        "height",
+        "age",
+        "gender"
+      ],
+      "logic": "Two parallel frameworks: BMI-adjusted percentile vs absolute percentile (both age/gender stratified). Cutoff zones for sarcopenia.",
+      "outputs": [
+        "All-cause mortality hazard ratio based on grip strength",
+        "Naive grip-strength trajectory projection",
+        "Sarcopenia risk: estimated age crossing diagnostic cutoffs",
+        "Achievable improvement targets with corresponding ACM reductions"
+      ]
+    }
+  },
+  "source": "longevity-tools.com",
+  "scraped_at": "2026-05-20",
+  "phenoage": {
+    "source": "Levine et al. 2018 (PMC5940111)",
+    "formula": "xb = sum(coefficient_i × biomarker_i) + intercept; MortalityScore = 1 - exp(-exp(xb) × (exp(0.0076927 × 120) - 1) / 0.0076927); PhenoAge = 141.50225 + ln(-0.00553 × ln(1 - MortalityScore)) / 0.090165",
+    "intercept": -19.907,
+    "gamma_gompertz": 0.0076927,
+    "coefficients": {
+      "albumin": {
+        "coef": -0.0336,
+        "unit": "g/L"
+      },
+      "creatinine": {
+        "coef": 0.0095,
+        "unit": "umol/L"
+      },
+      "glucose": {
+        "coef": 0.1953,
+        "unit": "mmol/L"
+      },
+      "log_crp": {
+        "coef": 0.0954,
+        "unit": "ln(mg/dL)"
+      },
+      "lymphocyte_pct": {
+        "coef": -0.012,
+        "unit": "%"
+      },
+      "MCV": {
+        "coef": 0.0268,
+        "unit": "fL"
+      },
+      "RDW": {
+        "coef": 0.3306,
+        "unit": "%"
+      },
+      "alkaline_phosphatase": {
+        "coef": 0.0019,
+        "unit": "U/L"
+      },
+      "WBC": {
+        "coef": 0.0554,
+        "unit": "1000 cells/uL"
+      },
+      "age": {
+        "coef": 0.0804,
+        "unit": "years"
+      }
+    },
+    "inputs": [
+      "albumin",
+      "creatinine",
+      "glucose",
+      "hsCRP (log)",
+      "lymphocyte %",
+      "MCV",
+      "RDW",
+      "ALP",
+      "WBC",
+      "chronological age"
+    ],
+    "unit": "years",
+    "direction": "lower_better (vs chronological age)",
+    "note": "Site author confirmed formula directly with Morgan Levine to resolve common implementation errors."
+  },
+  "bortz_blood_age": {
+    "source": "Bortz et al. 2023 (Nature Communications Biology, s42003-023-05456-z)",
+    "training_set": "UK Biobank, 306,000 individuals",
+    "advantage": "11% relative increase in predictive value over Levine PhenoAge",
+    "inputs": [
+      "cystatin C",
+      "RDW",
+      "GGT",
+      "SHBG",
+      "HbA1c",
+      "neutrophils (absolute)",
+      "hsCRP",
+      "MCV",
+      "monocytes (absolute)",
+      "MCH",
+      "ALP",
+      "glucose",
+      "albumin",
+      "urea",
+      "ApoA1",
+      "lymphocytes",
+      "total cholesterol",
+      "RBC",
+      "vitamin D",
+      "ALT",
+      "creatinine",
+      "chronological age"
+    ],
+    "input_count": 25,
+    "unit": "years",
+    "direction": "lower_better (vs chronological age)",
+    "note": "Most advanced biological age model based on blood tests; full formula in peer-reviewed paper, not published on site."
+  },
+  "recommended_panel": {
+    "blood_health_anemias": [
+      "RBC",
+      "WBC",
+      "RDW",
+      "MCV",
+      "MCH",
+      "Lymphocytes",
+      "Monocytes (absolute)",
+      "Neutrophils (absolute)",
+      "Serum Iron",
+      "Transferrin",
+      "Transferrin Saturation",
+      "TIBC (Iron-Binding Capacity)",
+      "Ferritin",
+      "Vitamin B12",
+      "Folate",
+      "Homocysteine"
+    ],
+    "lipids": [
+      "ApoB (replaces LDL, VLDL, non-HDL)",
+      "ApoA-1",
+      "Total Cholesterol",
+      "Triglycerides",
+      "HDL",
+      "Lp(a) (once in lifetime)"
+    ],
+    "glucose_metabolism": [
+      "Glucose (fasting)",
+      "Insulin (fasting)",
+      "HbA1c",
+      "C-peptide"
+    ],
+    "liver_function": [
+      "ALP",
+      "ALT",
+      "AST",
+      "GGT",
+      "Total Bilirubin",
+      "Albumin"
+    ],
+    "kidney_function": [
+      "Creatinine",
+      "Cystatin C",
+      "UREA/BUN",
+      "Uric Acid"
+    ],
+    "thyroid_function": [
+      "TSH",
+      "fT4",
+      "fT3",
+      "rT3",
+      "TPOAb",
+      "TRAb"
+    ],
+    "hormones": [
+      "Total Testosterone",
+      "Free Testosterone",
+      "Estradiol",
+      "LH",
+      "FSH",
+      "DHEAS",
+      "SHBG"
+    ],
+    "minerals": [
+      "Sodium",
+      "Potassium",
+      "Calcium"
+    ],
+    "minerals_excluded": [
+      "Magnesium (serum levels do not reflect body status)"
+    ],
+    "immune_screening": [
+      "Vitamin D (25-OH)",
+      "hsCRP",
+      "tPSA"
+    ]
+  }
+}
