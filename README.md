@@ -136,6 +136,7 @@ The underlying ranges come from published clinical literature and from longevity
 - [longevity-tools.com](https://www.longevity-tools.com) — the interactive interpreters this data was sourced from. Use these for understanding, not just numbers.
 - [Levine PhenoAge paper (2018)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5940111/) — biological age algorithm
 - [Humanity Bortz Blood Age (Nature 2024)](https://www.nature.com/articles/s41598-024-78930-1) — newer bio-age model
+- [Longevity Ranges](https://github.com/Biokub/longevity-ranges): open dataset of biomarker ranges with a cited source and verbatim quote per range
 
 ---
 
